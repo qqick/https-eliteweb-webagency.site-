@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Elite Web Agency</title>
+  <style>
+    body {font-family: Arial; text-align:center; background:#111; color:white;}
+    .btn {background:#00c3ff; padding:10px 20px; color:white; text-decoration:none; border-radius:5px;}
+  </style>
+</head>
+<body>
+  <h1>Elite Web Agency</h1>
+  <p>تصميم مواقع احترافية وتطوير حلول رقمية</p>
+  <a href="#" class="btn">تواصل معنا</a>
+</body>
+</html>
